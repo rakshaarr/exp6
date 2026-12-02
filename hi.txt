@@ -3,3 +3,14 @@ mkdir exp6
 • git branch
 • git branch feature-branch
 • git branch
+git switch -c feature-branc
+git branch
+git switch master
+git branch
+git merge feature-branch -m "Merged feature-branch into"
+git log --oneline
+
+
+exp3 cat hello.py
+exp2 cat student.py
+exp1 git log --oneline
