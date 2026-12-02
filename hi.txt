@@ -1,0 +1,5 @@
+mkdir exp6
+• cd exp6
+• git branch
+• git branch feature-branch
+• git branch
